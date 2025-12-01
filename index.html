@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>이미지 전체 화면 + 네이버 버튼</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+    }
+
+    /* 배경 이미지를 화면에 꽉 차게 */
+    body {
+      background: url("img/1.png") no-repeat center center fixed;
+      background-size: cover; /* 화면 비율에 맞게 꽉 채우기 */
+      font-family: sans-serif;
+    }
+
+    /* 60x60 버튼 */
+    .naver-btn {
+      position: fixed;      /* 화면 한 곳에 고정 (우측 하단 예시) */
+      right: 700px;
+      bottom: 200px;
+      width: 450px;
+      height: 400px;
+      border-radius: 50%;
+      border: none;
+      background: transparent; /* 네이버 컬러 느낌 */
+      color: transparent;
+      opacity: 0%;
+      font-weight: bold;
+      font-size: 0px;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .naver-btn:hover {
+      opacity: 0.85;
+    }
+  </style>
+</head>
+<body>
+  <!-- 네이버로 이동하는 60x60 버튼 -->
+  <a href="https://doit-doil.github.io/where/" class="naver-btn" target="_blank" rel="noopener">
+    N
+  </a>
+</body>
+</html>
